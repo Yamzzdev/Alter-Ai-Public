@@ -1,0 +1,17 @@
+# Credential files — JANGAN DI-COMMIT
+serviceAccount.json
+firebaseAdmin.json
+secret.json
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+Thumbs.db
