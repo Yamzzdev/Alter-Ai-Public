@@ -31,7 +31,7 @@ AlterAi adalah web AI coding assistant open source yang dibangun dengan Express.
 ### 1. Clone repo
 
 ```
-git clone https://github.com/username/alter-ai.git
+git clone https://github.com/Yamzzdev/Alter-Ai-Public.git
 cd alter-ai
 npm install
 ```
